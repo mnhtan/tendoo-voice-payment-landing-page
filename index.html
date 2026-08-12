@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loa Thông Báo Thanh Toán Tendoo QR PRO - Viettel Telecom</title>
+  <meta name="description"
+    content="Loa thông báo thanh toán Tendoo QR PRO & Tendoo Lite giúp cửa hàng nhận thông báo giao dịch bằng giọng nói lập tức. Không cần kiểm tra điện thoại, an toàn tuyệt đối.">
+  <meta name="keywords"
+    content="Loa QR Viettel, Tendoo QR PRO, Tendoo Lite, Tendoo by Viettel, Loa thông báo thanh toán, Viettel Money, Loa báo tiền QR">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+  <link rel="shortcut icon" type="image/png" href="./assets/images/favicon.png">
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Loa Thông Báo Thanh Toán Tendoo QR PRO - Viettel Telecom">
+  <meta property="og:description"
+    content="Thanh toán đến đâu, loa báo đến đó. Tích hợp sẵn SIM Data 4G + WiFi, bảo hành 1 đổi 1 chính hãng Viettel.">
+  <meta property="og:image" content="./assets/images/tendoo_front_qr.png">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       SITE HEADER & NAVIGATION
+       ========================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <img src="./assets/images/viettel-logo.png" alt="Viettel Telecom" class="brand-logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#hero" class="nav-link active">Tổng quan</a>
+        <a href="#features" class="nav-link">Tính năng</a>
+        <a href="#products" class="nav-link">Sản phẩm</a>
+        <a href="#banks" class="nav-link">Ngân hàng hỗ trợ</a>
+        <a href="#guide" class="nav-link">Hướng dẫn</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0384657533" class="hotline-link">
+          <i class="fas fa-phone-alt"></i> 0384 657 533
+        </a>
+        <a href="https://zalo.me/0384657533" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">
+          <img src="./assets/images/logo_zalo.png" alt="Zalo" class="btn-zalo-img"> Chat Zalo
+        </a>
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       1. HERO SECTION
+       ========================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span> Giải pháp Thanh toán 4.0
+        </div>
+
+        <h1 class="hero-title">
+          Thanh toán đến đâu,<br>
+          <span class="hero-title-highlight">loa báo đến đó.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Loa thông báo thanh toán Tendoo chính hãng Viettel. Nhận thông báo giao dịch bằng giọng nói lập tức 24/7. Hỗ
+          trợ 7 Ngân hàng lớn (MB, VPB, ICB, BIDV, VCB, TCB, ACB).
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn-primary btn-pill btn-lg">
+            Mua ngay chỉ 560k <i class="fas fa-arrow-right"></i>
+          </a>
+          <button class="btn btn-outline btn-pill btn-lg" id="playHeroVideoBtn">
+            <i class="fas fa-play"></i> Xem video
+          </button>
+        </div>
+
+        <div class="hero-stats-row">
+          <div class="hero-stat-item">
+            <div class="stat-value">10k+</div>
+            <div class="stat-label">Cửa hàng sử dụng</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat-item">
+            <div class="stat-value">0s</div>
+            <div class="stat-label">Độ trễ thông báo</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Right -->
+      <div class="hero-visual-container">
+        <div class="hero-backdrop-glow"></div>
+        <div class="zoom-image-wrapper" id="heroZoomWrapper">
+          <img src="./assets/images/sale-combo-thiet-bi.webp"
+            alt="Combo thiết bị loa thông báo thanh toán Tendoo Viettel" class="product-hero-image" id="heroZoomImg">
+          <div class="zoom-hint-tag"><i class="fas fa-search-plus"></i> Rê chuột để soi chi tiết</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       2. TẠI SAO CHỌN TENDOO? SECTION
+       ========================================== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Tại sao chọn Tendoo?</h2>
+        <p class="section-subtitle">
+          Thiết bị tất cả trong một tích hợp mọi tính năng kinh doanh, giúp bạn tiết kiệm chi phí và phục vụ khách hàng.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1: Thông báo bằng giọng nói -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fas fa-volume-up"></i>
+          </div>
+          <h3 class="feature-card-title">Thông báo bằng giọng nói</h3>
+          <p class="feature-card-desc">
+            Giao dịch thành công sẽ nhận được ngay lập tức. Âm lượng lớn phù hợp cho nhà hàng, dịch vụ giải trí cũng như
+            quán ăn, tiệm trà sữa.
+          </p>
+        </div>
+
+        <!-- Card 2: Pin 2000mAh -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fas fa-battery-full"></i>
+          </div>
+          <h3 class="feature-card-title">Pin 2000mAh</h3>
+          <p class="feature-card-desc">
+            Hoạt động liên tục tới 5 ngày mà không lo hết pin giữa chừng.
+          </p>
+        </div>
+
+        <!-- Card 3: Không cần mở App -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3 class="feature-card-title">Không cần mở App</h3>
+          <p class="feature-card-desc">
+            Rảnh tay hoàn toàn, không cần liên tục kiểm tra điện thoại xem tiền đã vào tài khoản chưa.
+          </p>
+        </div>
+
+        <!-- Card 4: Kết nối linh hoạt WIFI + 4G -->
+        <div class="feature-card feature-card-wide">
+          <div class="feature-wide-content">
+            <div class="feature-icon-box">
+              <i class="fas fa-wifi"></i>
+            </div>
+            <h3 class="feature-card-title">Kết nối linh hoạt WIFI + 4G</h3>
+            <p class="feature-card-desc">
+              Tích hợp sẵn SIM data 4G, đảm bảo kết nối trực tuyến mọi lúc mọi nơi kể cả khi mất điện hay không có WIFI.
+            </p>
+          </div>
+          <div class="feature-wide-image">
+            <img src="./assets/images/tendoo_back_mesh.png" alt="Tendoo kết nối WIFI + 4G">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. NGÂN HÀNG HỖ TRỢ SECTION
+       ========================================== -->
+  <section class="banks-section" id="banks">
+    <div class="container text-center">
+      <div class="section-header">
+        <div class="hero-badge" style="margin-bottom: 12px; background: rgba(187, 0, 30, 0.08); color: var(--primary);">
+          <span class="badge-dot" style="background: var(--primary);"></span> 7 Ngân Hàng Hỗ Trợ Trực Tiếp
+        </div>
+        <h2 class="section-title">Liên kết 7 Ngân hàng lớn nhất</h2>
+        <p class="section-subtitle">
+          Loa Tendoo thông báo bằng giọng nói tức thì khi nhận tiền chuyển khoản từ 7 ngân hàng lớn nhất Việt Nam:
+        </p>
+      </div>
+
+      <!-- Highlighted 7 Direct Supported Banks (Logos only) -->
+      <div class="supported-banks-featured">
+        <div class="bank-card-highlight" title="MBBank (MB)">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/MB.png" alt="MBBank">
+        </div>
+        <div class="bank-card-highlight" title="VPBank (VPB)">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/VPB.png" alt="VPBank">
+        </div>
+        <div class="bank-card-highlight" title="VietinBank (ICB)">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/ICB.png" alt="VietinBank">
+        </div>
+        <div class="bank-card-highlight" title="BIDV">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/BIDV.png" alt="BIDV">
+        </div>
+        <div class="bank-card-highlight" title="Vietcombank (VCB)">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/VCB.png" alt="Vietcombank">
+        </div>
+        <div class="bank-card-highlight" title="Techcombank (TCB)">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/TCB.png" alt="Techcombank">
+        </div>
+        <div class="bank-card-highlight" title="ACB">
+          <div class="bank-card-badge">Hỗ trợ chính thức</div>
+          <img src="./assets/images/banks/ACB.png" alt="ACB">
+        </div>
+      </div>
+
+      <!-- Announcement Banner for Upcoming Banks -->
+      <div class="upcoming-banks-notice">
+        <div class="upcoming-notice-content">
+          <i class="fas fa-rocket notice-icon"></i>
+          <div>
+            <h4 class="notice-title">Sẽ hỗ trợ các ngân hàng khác trong thời gian tới</h4>
+            <p class="notice-desc">Viettel Telecom đang mở rộng liên kết API để sớm hỗ trợ toàn bộ các ngân hàng còn lại
+              và các ví điện tử tại Việt Nam.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary list of additional upcoming banks (Logos only) -->
+      <div class="upcoming-banks-list">
+        <span class="upcoming-label">Dự kiến hỗ trợ tiếp theo:</span>
+        <div class="bank-pill-upcoming" title="Agribank"><img src="./assets/images/banks/VBA.png" alt="Agribank"></div>
+        <div class="bank-pill-upcoming" title="TPBank"><img src="./assets/images/banks/TPB.png" alt="TPBank"></div>
+        <div class="bank-pill-upcoming" title="Sacombank"><img src="./assets/images/banks/STB.png" alt="Sacombank">
+        </div>
+        <div class="bank-pill-upcoming" title="HDBank"><img src="./assets/images/banks/HDB.png" alt="HDBank"></div>
+        <div class="bank-pill-upcoming" title="MoMo"><img src="./assets/images/banks/momo.png" alt="MoMo"></div>
+        <div class="bank-pill-upcoming" title="Viettel Money"><img src="./assets/images/banks/VTLMONEY.png"
+            alt="Viettel Money"></div>
+        <div class="bank-pill-upcoming" title="VIB"><img src="./assets/images/banks/VIB.png" alt="VIB"></div>
+        <div class="bank-pill-upcoming" title="MSB"><img src="./assets/images/banks/MSB.png" alt="MSB"></div>
+        <div class="bank-pill-upcoming" title="OCB"><img src="./assets/images/banks/OCB.png" alt="OCB"></div>
+        <div class="bank-pill-upcoming" title="LPBank"><img src="./assets/images/banks/LPB.png" alt="LPB"></div>
+        <div class="bank-pill-upcoming" title="SHB"><img src="./assets/images/banks/SHB.png" alt="SHB"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. VIDEO SHOWCASE SECTION (VIDEO CHÍNH & HƯỚNG DẪN)
+       ========================================== -->
+  <section class="video-showcase-section" id="guide">
+    <div class="container text-center">
+      <div class="section-header">
+        <div class="hero-badge" style="margin-bottom: 16px;">
+          <span class="badge-dot"></span> Video Trực Quan
+        </div>
+        <h2 class="section-title">Hướng Dẫn Kết Nối & Trải Nghiệm Loa Tendoo</h2>
+        <p class="section-subtitle">
+          Xem video hướng dẫn chi tiết cách kết nối thiết bị cắm là chạy và trải nghiệm nhận thông báo giọng nói thực
+          tế.
+        </p>
+      </div>
+
+      <div class="main-video-wrapper">
+        <div class="video-player-box">
+          <video id="mainVideoPlayer" controls class="main-video-element">
+            <source src="./assets/images/Huong-dan-ket-noi-Loa-thong-bao-thanh-to_Media_1602533931489500_001_1080p.mp4"
+              type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ phát video.
+          </video>
+        </div>
+
+        <div class="video-playlist-tabs">
+          <button class="video-tab-btn active"
+            onclick="switchMainVideo('./assets/images/Huong-dan-ket-noi-Loa-thong-bao-thanh-to_Media_1602533931489500_001_1080p.mp4', this)">
+            <i class="fas fa-play"></i>
+            <div>
+              <div class="tab-title">1. Hướng dẫn kết nối & Cài đặt (Video chính)</div>
+              <div class="tab-sub">Chi tiết quy trình cắm SIM, nguồn & Kết nối • 1080p Full HD</div>
+            </div>
+          </button>
+
+          <button class="video-tab-btn"
+            onclick="switchMainVideo('./assets/images/Cac-ho-kinh-doanh-co-nhu-cau-mua-loa-tho_Media_4373312506243397_001_1080p.mp4', this)">
+            <i class="fas fa-play"></i>
+            <div>
+              <div class="tab-title">2. Giới thiệu & Trải nghiệm thực tế cửa hàng</div>
+              <div class="tab-sub">Dành cho Hộ kinh doanh, nhà hàng, bán lẻ • 1080p Full HD</div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. SẢN PHẨM PHÙ HỢP VỚI BẠN SECTION
+       ========================================== -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Sản phẩm phù hợp với bạn</h2>
+        <p class="section-subtitle">
+          Lựa chọn phiên bản phù hợp với nhu cầu kinh doanh của cửa hàng.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1: Tendoo QR Tĩnh (Tendoo Lite ZL10SN) -->
+        <div class="product-card">
+          <div class="product-tag tag-gray">Phiên bản Tĩnh</div>
+
+          <div class="product-img-box">
+            <img src="./assets/images/media_1786074311844.jpg" alt="Tendoo QR Tĩnh (Tendoo Lite)">
+          </div>
+
+          <button class="audio-test-btn"
+            onclick="playAudioFile('./assets/voice/400_1.m4a', 'Đang phát giọng đọc mẫu Tendoo QR Tĩnh (400k)...')">
+            <i class="fas fa-play"></i> Nghe thử giọng nói
+          </button>
+
+          <h3 class="product-card-title">Tendoo QR Tĩnh (Loa 400)</h3>
+          <div class="product-card-price">400.000đ <span class="price-sub">/ năm 1</span></div>
+          <div class="price-next-year-badge"><i class="fas fa-sync-alt"></i> Từ năm 2 chỉ: <strong>100.000đ/năm</strong>
+          </div>
+
+          <ul class="product-checklist">
+            <li><i class="fas fa-check-circle"></i> <strong>Giá năm đầu:</strong> 400.000đ (Đã gồm SIM 2GB)</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Năm thứ 2:</strong> 100.000đ/năm (Phí SIM & phần mềm)</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Model:</strong> Tendoo Lite (ZL10SN) - QR Tĩnh</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Kết nối:</strong> Nano SIM 4G Viettel + Wi-Fi</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Nguồn & Pin:</strong> Pin 2000mAh (Sạc Type-C)</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Ngân hàng:</strong> Hỗ trợ 7 Ngân hàng lớn nhất</li>
+          </ul>
+
+          <button class="btn btn-outline btn-pill btn-full"
+            onclick="openOrderModal('Tendoo QR Tĩnh (Loa 400)', '400.000đ năm đầu (Năm 2: 100k/năm)')">
+            <i class="fas fa-comments"></i> LIÊN HỆ MUA NGAY
+          </button>
+        </div>
+
+        <!-- Product 2: Tendoo QR PRO (Featured 560k) -->
+        <div class="product-card product-card-featured">
+          <div class="product-tag tag-red">Nổi bật</div>
+
+          <div class="product-img-box">
+            <img src="./assets/images/tendoo_front_qr.png" alt="Tendoo QR PRO">
+          </div>
+
+          <button class="audio-test-btn"
+            onclick="playAudioFile('./assets/voice/560_1.m4a', 'Đang phát giọng đọc mẫu Tendoo QR PRO (560k)...')">
+            <i class="fas fa-play"></i> Nghe thử giọng nói
+          </button>
+
+          <h3 class="product-card-title">Tendoo QR PRO (Loa 560k)</h3>
+          <div class="product-card-price">560.000đ <span class="price-sub">/ năm 1</span></div>
+          <div class="price-next-year-badge"><i class="fas fa-sync-alt"></i> Từ năm 2 chỉ: <strong>100.000đ/năm</strong>
+          </div>
+
+          <ul class="product-checklist">
+            <li><i class="fas fa-check-circle"></i> <strong>Giá năm đầu:</strong> 560.000đ (Đã gồm SIM 2GB)</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Năm thứ 2:</strong> 100.000đ/năm (Phí SIM & phần mềm)</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Màn hình:</strong> LCD Động hiển thị Dynamic QR</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Kết nối:</strong> Nano SIM 4G Viettel + Wi-Fi</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Nguồn & Pin:</strong> Pin 2000mAh (Sạc Type-C)</li>
+            <li><i class="fas fa-check-circle"></i> <strong>Ngân hàng:</strong> Hỗ trợ 7 Ngân hàng lớn nhất</li>
+          </ul>
+
+          <button class="btn btn-primary btn-pill btn-full"
+            onclick="openOrderModal('Tendoo QR PRO (Loa 560k)', '560.000đ năm đầu (Năm 2: 100k/năm)')">
+            <i class="fas fa-comments"></i> LIÊN HỆ MUA NGAY
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. SO SÁNH CHI TIẾT SECTION
+       ========================================== -->
+  <section class="comparison-section" id="comparison">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">So sánh chi tiết</h2>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th class="col-feature">Thông số & Tính năng</th>
+              <th class="col-static">Tendoo QR Tĩnh</th>
+              <th class="col-dynamic highlighted-header">Tendoo QR PRO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="feature-label">Model sản phẩm</td>
+              <td>Tendoo Lite (ZL10SN) - QR Tĩnh</td>
+              <td class="highlighted-cell text-bold">Tendoo QR PRO - LCD QR Động</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Giá năm đầu (Gồm loa + SIM 2GB/năm)</td>
+              <td class="text-bold">400.000đ</td>
+              <td class="highlighted-cell text-red-bold">560.000đ</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Phí duy trì từ năm 2 (Gồm SIM 2GB & phần mềm)</td>
+              <td class="text-bold">100.000đ/năm</td>
+              <td class="highlighted-cell text-bold">100.000đ/năm</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Số ngân hàng hỗ trợ trực tiếp</td>
+              <td colspan="2" class="text-center"
+                style="background: rgba(187, 0, 30, 0.04); font-weight: 700; padding: 16px;">
+                7 Ngân hàng lớn: <strong>MBBank, VPBank, VietinBank, BIDV, Vietcombank, Techcombank, ACB</strong><br>
+                <span style="font-weight: 600; color: var(--primary); font-size: 0.88rem;">🚀 Sẽ hỗ trợ thêm các ngân
+                  hàng khác trong thời gian tới</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="feature-label">Gói SIM Data 4G đi kèm</td>
+              <td>Tặng sẵn SIM Data 2GB/năm</td>
+              <td class="highlighted-cell">Tặng sẵn SIM Data 2GB/năm</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Kích thước (Rộng × Dày × Cao)</td>
+              <td>100 × 60.3 × 144.5 (mm)</td>
+              <td class="highlighted-cell">97 × 103 × 62 (mm)</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Màn hình QR Code</td>
+              <td>In tĩnh theo shop</td>
+              <td class="highlighted-cell text-bold">Màn hình LCD Động (Dynamic)</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Kết nối Mạng</td>
+              <td>01 Nano SIM 4G Viettel + Wi-Fi</td>
+              <td class="highlighted-cell">01 Nano SIM 4G Viettel + Wi-Fi</td>
+            </tr>
+            <tr>
+              <td class="feature-label">Dung lượng Pin & Điện áp</td>
+              <td>2000mAh (5V ⎓ 1A Type-C)</td>
+              <td class="highlighted-cell">2000mAh (5V ⎓ 1A Type-C)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-note text-right">
+        *Giá sản phẩm và dịch vụ đã bao gồm VAT
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. FINAL CTA BANNER SECTION
+       ========================================== -->
+  <section class="cta-banner-section" id="pricing">
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-content">
+          <h2 class="cta-title">
+            Sẵn sàng để việc nhận thanh toán trở nên đơn giản hơn?
+          </h2>
+          <p class="cta-subtitle">
+            Liên hệ ngay hôm nay để nhận ưu đãi SIM Data 4G và miễn phí 1 năm quản lý thiết bị.
+          </p>
+
+          <div class="cta-actions">
+            <a href="https://zalo.me/0384657533" target="_blank" rel="noopener noreferrer"
+              class="btn btn-zalo btn-pill btn-lg">
+              <img src="./assets/images/logo_zalo.png" alt="Zalo" class="btn-zalo-img"> Chat ngay qua Zalo
+            </a>
+            <a href="tel:0384657533" class="btn btn-primary btn-pill btn-lg">
+              <i class="fas fa-phone-alt"></i> Số điện thoại: 0384 657 533
+            </a>
+          </div>
+        </div>
+
+        <div class="cta-image-wrapper" onclick="openPosterModal('./assets/images/catalog_solution_800k.jpg')"
+          title="Bấm để xem ảnh phóng to">
+          <img src="./assets/images/catalog_solution_800k.jpg" alt="Quét mã Zalo điểm bán Tendoo Viettel"
+            class="cta-poster-img">
+          <div class="cta-img-zoom-badge"><i class="fas fa-search-plus"></i> Xem ảnh lớn</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. FAQ ACCORDION SECTION
+       ========================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Câu hỏi thường gặp</h2>
+        <p class="section-subtitle">Giải đáp thắc mắc chi tiết về thiết bị loa thông báo thanh toán Tendoo.</p>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item active">
+          <button class="faq-header">
+            <span>Loa Tendoo hỗ trợ những ngân hàng nào?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-body" style="max-height: 200px;">
+            <p class="faq-text">
+              Loa Tendoo hiện đã hỗ trợ trực tiếp 7 ngân hàng lớn tại Việt Nam gồm: <strong>MBBank, VPBank, VietinBank,
+                BIDV, Vietcombank (VCB), Techcombank, ACB</strong>. Viettel Telecom đang tiếp tục mở rộng liên kết API
+              để hỗ trợ toàn bộ các ngân hàng khác trong thời gian tới.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Chi phí sử dụng Loa Tendoo năm đầu và phí gia hạn từ năm thứ 2 như thế nào?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-body">
+            <p class="faq-text">
+              - <strong>Loa Tendoo QR PRO (Loa 560k):</strong> Năm đầu <strong>560.000đ</strong> (đã gồm thiết bị + tặng
+              sẵn SIM Data 4G 2GB/năm). Từ năm thứ 2 phí duy trì SIM & dịch vụ chỉ <strong>100.000đ/năm</strong>.<br>
+              - <strong>Loa Tendoo QR Tĩnh (Loa 400k):</strong> Năm đầu <strong>400.000đ</strong> (đã gồm thiết bị +
+              tặng sẵn SIM Data 4G 2GB/năm). Từ năm thứ 2 phí duy trì dịch vụ chỉ <strong>100.000đ/năm</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Loa Tendoo đọc tiếng Việt có rõ không?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-body">
+            <p class="faq-text">
+              Loa trang bị công suất âm thanh lớn, giọng đọc tiếng Việt chuẩn, tự động đọc chính xác số tiền nhận ngay
+              lập tức khi tiền về tài khoản.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Nếu cửa hàng mất WIFI thì loa có hoạt động không?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-body">
+            <p class="faq-text">
+              Có! Tendoo tích hợp sẵn SIM Data 4G Viettel. Khi kết nối WIFI bị gián đoạn, thiết bị tự động duy trì mạng
+              4G giúp nhận thông báo liên tục 24/7.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Chính sách bảo hành thiết bị thế nào?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-body">
+            <p class="faq-text">
+              Sản phẩm được bảo hành chính hãng từ Viettel, 1 đổi 1 trong thời gian bảo hành nếu xuất hiện lỗi kỹ thuật
+              từ nhà sản xuất.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Làm thế nào để liên hệ mua thiết bị?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-body">
+            <p class="faq-text">
+              Bạn có thể nhắn tin trực tiếp qua Zalo <a href="https://zalo.me/0384657533" target="_blank" rel="noopener"
+                style="color: #0068FF; font-weight: 700;">0384 657 533</a> hoặc gọi điện trực tiếp tới số điện thoại <a
+                href="tel:0384657533" style="color: var(--primary); font-weight: 700;">0384 657 533</a> (miễn phí) để
+              được nhân viên Viettel hỗ trợ nhanh chóng nhất.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       9. FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-brand">
+          <img src="./assets/images/viettel-logo.png" alt="Viettel Telecom" class="brand-logo-img">
+
+          <p class="footer-desc">
+            Giải pháp thiết bị thông báo thanh toán thông minh, được phát triển bởi Viettel.
+          </p>
+
+          <div class="footer-copyright">
+            © 2024 Telecom by Viettel. Tất cả quyền được bảo lưu.
+          </div>
+        </div>
+
+        <div class="footer-col-links">
+          <h4 class="footer-col-title">Chính sách & Quy định</h4>
+          <ul class="footer-links-list">
+            <li><a href="#hero">Về chúng tôi</a></li>
+            <li><a href="#features">Điều khoản sử dụng</a></li>
+            <li><a href="#privacy">Chính sách bảo mật</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col-contact">
+          <h4 class="footer-col-title">Hỗ trợ khách hàng</h4>
+          <ul class="footer-contact-list">
+            <li><i class="fas fa-phone-alt"></i> Số điện thoại bán hàng: <a href="tel:0384657533">0384 657 533</a></li>
+            <li><i class="fas fa-headset"></i> Hỗ trợ kỹ thuật: <a href="tel:0384657533">0384 657 533</a></li>
+            <li><img src="./assets/images/logo_zalo.png" alt="Zalo" class="footer-zalo-icon"> Chat Zalo: <a
+                href="https://zalo.me/0384657533" target="_blank" rel="noopener">0384 657 533</a></li>
+            <li><i class="fas fa-globe"></i> <a href="https://tendoo.vn" target="_blank"
+                rel="noopener">https://tendoo.vn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       ORDER / CONSULTATION MODAL
+       ========================================== -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-card modal-card-contact">
+      <button class="modal-close-btn" onclick="closeOrderModal()">&times;</button>
+      <div class="modal-header text-center">
+        <h3 class="modal-title" id="modalProductName">Liên hệ mua hàng & Tư vấn</h3>
+        <p class="modal-subtitle" id="modalProductPrice">Liên hệ trực tiếp qua Zalo hoặc số điện thoại để nhân viên
+          Viettel hỗ trợ ngay lập tức</p>
+      </div>
+
+      <div class="modal-contact-actions">
+        <a href="https://zalo.me/0384657533" id="modalZaloLink" target="_blank" rel="noopener noreferrer"
+          class="contact-option-btn option-zalo">
+          <div class="option-icon-box">
+            <img src="./assets/images/logo_zalo.png" alt="Zalo" class="option-zalo-img">
+          </div>
+          <div class="option-info">
+            <div class="option-title">Chat ngay qua Zalo</div>
+            <div class="option-sub">0384 657 533 • Phản hồi ngay lập tức</div>
+          </div>
+          <i class="fas fa-chevron-right option-arrow"></i>
+        </a>
+
+        <a href="tel:0384657533" class="contact-option-btn option-phone">
+          <div class="option-icon-box">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <div class="option-info">
+            <div class="option-title">Gọi số điện thoại tư vấn trực tiếp</div>
+            <div class="option-sub">0384 657 533 </div>
+          </div>
+          <i class="fas fa-chevron-right option-arrow"></i>
+        </a>
+      </div>
+
+      <div class="modal-divider">
+        <span>Hoặc để lại thông tin để Viettel gọi lại</span>
+      </div>
+
+      <form id="orderForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label class="form-label" for="custPhone">Số điện thoại của bạn *</label>
+          <input type="tel" id="custPhone" class="form-input" placeholder="Nhập số điện thoại (ví dụ: 09xxxxxxx)"
+            required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="custName">Họ và tên (Tùy chọn)</label>
+          <input type="text" id="custName" class="form-input" placeholder="Nguyễn Văn A">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="custAddress">Tên cửa hàng / Địa chỉ (Tùy chọn)</label>
+          <input type="text" id="custAddress" class="form-input" placeholder="Số 123 Đường ABC, Quận 1, TP.HCM">
+        </div>
+        <button type="submit" class="btn btn-primary btn-pill btn-full">
+          <i class="fas fa-paper-plane"></i> Gửi yêu cầu gọi lại
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Audio Toast Notification -->
+  <div class="audio-toast" id="audioToast">
+    <i class="fas fa-volume-up"></i>
+    <span id="audioToastText">Đang phát âm thanh mẫu...</span>
+  </div>
+
+  <!-- Image Lightbox Preview Modal -->
+  <div class="modal-overlay" id="posterModal">
+    <div class="modal-card modal-card-image"
+      style="max-width: 90vw; max-height: 90vh; padding: 20px; text-align: center; background: #1c1b1b; border: 1px solid var(--border-light); border-radius: var(--rounded-xl);">
+      <button class="modal-close-btn" style="color: #fff; top: 12px; right: 16px; font-size: 2rem;"
+        onclick="closePosterModal()">&times;</button>
+      <img id="posterModalImg" src="" alt="Xem ảnh phóng to"
+        style="max-width: 100%; max-height: 80vh; object-fit: contain; margin: 0 auto; display: block; border-radius: 8px;">
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-card modal-card-video">
+      <button class="modal-close-btn" onclick="closeVideoModal()">&times;</button>
+      <div class="video-container">
+        <video id="heroVideoPlayer" controls width="100%"
+          style="border-radius: var(--rounded-md); max-height: 480px; width: 100%; display: block;">
+          <source src="./assets/images/Huong-dan-ket-noi-Loa-thong-bao-thanh-to_Media_1602533931489500_001_1080p.mp4"
+            type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ phát video.
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FLOATING CONTACT BUTTONS (ZALO & CALL)
+       ========================================== -->
+  <div class="floating-contact-container">
+    <a href="tel:0384657533" class="floating-btn floating-btn-phone" title="Gọi số điện thoại: 0384 657 533"
+      aria-label="Gọi ngay 0384657533">
+      <i class="fas fa-phone-alt"></i>
+      <span class="floating-tooltip">Gọi ngay: 0384 657 533</span>
+    </a>
+
+    <a href="https://zalo.me/0384657533" target="_blank" rel="noopener noreferrer"
+      class="floating-btn floating-btn-zalo" title="Chat Zalo: 0384 657 533" aria-label="Chat qua Zalo">
+      <div class="zalo-img-wrapper">
+        <img src="./assets/images/logo_zalo.png" alt="Zalo" class="zalo-img-icon">
+      </div>
+      <span class="floating-tooltip">Chat Zalo: 0384 657 533</span>
+    </a>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
