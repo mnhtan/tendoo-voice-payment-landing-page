@@ -280,31 +280,32 @@
 
       <div class="main-video-wrapper">
         <div class="video-player-box">
-          <video id="mainVideoPlayer" controls class="main-video-element">
-            <source src="./assets/images/Huong-dan-ket-noi-Loa-thong-bao-thanh-to_Media_1602533931489500_001_1080p.mp4"
-              type="video/mp4">
-            Trình duyệt của bạn không hỗ trợ phát video.
-          </video>
+          <iframe id="mainVideoPlayer" class="main-video-element"
+            src="https://www.youtube.com/embed/zUe7wwuWkhA"
+            title="Hướng Dẫn Kết Nối & Trải Nghiệm Loa Tendoo"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
         </div>
 
         <div class="video-playlist-tabs">
           <button class="video-tab-btn active"
-            onclick="switchMainVideo('./assets/images/Huong-dan-ket-noi-Loa-thong-bao-thanh-to_Media_1602533931489500_001_1080p.mp4', this)">
-            <i class="fas fa-play"></i>
+            onclick="switchMainVideo('https://www.youtube.com/embed/zUe7wwuWkhA', this)">
+            <i class="fab fa-youtube" style="color: #ff0000; font-size: 1.25rem;"></i>
             <div>
-              <div class="tab-title">1. Hướng dẫn kết nối & Cài đặt (Video chính)</div>
+              <div class="tab-title">1. Hướng dẫn kết nối & Cài đặt (YouTube)</div>
               <div class="tab-sub">Chi tiết quy trình cắm SIM, nguồn & Kết nối • 1080p Full HD</div>
             </div>
           </button>
 
-          <button class="video-tab-btn"
-            onclick="switchMainVideo('./assets/images/Cac-ho-kinh-doanh-co-nhu-cau-mua-loa-tho_Media_4373312506243397_001_1080p.mp4', this)">
-            <i class="fas fa-play"></i>
+          <a href="https://youtu.be/zUe7wwuWkhA" target="_blank" rel="noopener noreferrer" class="video-tab-btn">
+            <i class="fas fa-external-link-alt" style="color: var(--color-primary); font-size: 1.1rem;"></i>
             <div>
-              <div class="tab-title">2. Giới thiệu & Trải nghiệm thực tế cửa hàng</div>
-              <div class="tab-sub">Dành cho Hộ kinh doanh, nhà hàng, bán lẻ • 1080p Full HD</div>
+              <div class="tab-title">2. Xem trực tiếp trên YouTube</div>
+              <div class="tab-sub">Mở ứng dụng YouTube hoặc trình duyệt • 1080p Full HD</div>
             </div>
-          </button>
+          </a>
         </div>
       </div>
     </div>
@@ -728,12 +729,14 @@
     <div class="modal-card modal-card-video">
       <button class="modal-close-btn" onclick="closeVideoModal()">&times;</button>
       <div class="video-container">
-        <video id="heroVideoPlayer" controls width="100%"
-          style="border-radius: var(--rounded-md); max-height: 480px; width: 100%; display: block;">
-          <source src="./assets/images/Huong-dan-ket-noi-Loa-thong-bao-thanh-to_Media_1602533931489500_001_1080p.mp4"
-            type="video/mp4">
-          Trình duyệt của bạn không hỗ trợ phát video.
-        </video>
+        <iframe id="heroVideoPlayer" width="100%" height="400"
+          src="https://www.youtube.com/embed/zUe7wwuWkhA"
+          title="Hướng dẫn kết nối Loa Tendoo"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          style="border-radius: var(--rounded-md); width: 100%; aspect-ratio: 16/9; display: block;">
+        </iframe>
       </div>
     </div>
   </div>

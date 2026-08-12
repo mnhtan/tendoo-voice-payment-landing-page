@@ -254,33 +254,30 @@ function initVideoModal() {
 
 function openVideoModal() {
   const modal = document.getElementById('videoModal');
-  const video = document.getElementById('heroVideoPlayer');
+  const iframe = document.getElementById('heroVideoPlayer');
   if (modal) {
     modal.classList.add('open');
-    if (video) {
-      video.currentTime = 0;
-      video.play().catch(() => { });
+    if (iframe) {
+      iframe.src = 'https://www.youtube.com/embed/zUe7wwuWkhA?autoplay=1';
     }
   }
 }
 
 function closeVideoModal() {
   const modal = document.getElementById('videoModal');
-  const video = document.getElementById('heroVideoPlayer');
+  const iframe = document.getElementById('heroVideoPlayer');
   if (modal) {
-    if (video) {
-      video.pause();
+    if (iframe) {
+      iframe.src = 'https://www.youtube.com/embed/zUe7wwuWkhA';
     }
     modal.classList.remove('open');
   }
 }
 
 function switchMainVideo(src, btnEl) {
-  const video = document.getElementById('mainVideoPlayer');
-  if (video) {
-    video.src = src;
-    video.currentTime = 0;
-    video.play().catch(() => { });
+  const iframe = document.getElementById('mainVideoPlayer');
+  if (iframe) {
+    iframe.src = src;
   }
 
   const tabs = document.querySelectorAll('.video-tab-btn');
