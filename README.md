@@ -4,11 +4,11 @@ Trang giới thiệu loa thông báo thanh toán QR của Tendoo. Người xem c
 
 ## Ảnh giao diện thật
 
-[**Mở trang Tendoo thật**](https://tendoo-voice.vercel.app/#features)
+[**Mở trang Tendoo thật**](https://tendoo-voice.vercel.app/)
 
-[![Ảnh chụp phần tính năng trên trang Tendoo](docs/screenshots/tendoo-tinh-nang.jpg)](https://tendoo-voice.vercel.app/#features)
+[![Ảnh chụp màn hình chính của Tendoo: Thanh toán đến đâu, loa báo đến đó](docs/screenshots/tendoo-trang-chu.jpg)](https://tendoo-voice.vercel.app/)
 
-Xem trực tiếp các mục Tính năng, Sản phẩm và Hướng dẫn kết nối trên trang gốc.
+Màn hình đầu tiên khi mở trang Tendoo, với phần giới thiệu loa và nút xem video.
 
 ## Bắt đầu
 
